@@ -1,0 +1,35 @@
+===========================================================================
+====== Patient ID: SAMPLE-001 | Encounter ID: SAMPLE-ENC-001 | Date: 2024-01-15 ======
+===========================================================================
+
+***** SYNTHETIC EXAMPLE RECORD - not a real patient, for pipeline testing only *****
+
+Routine EEG Report
+
+HISTORY: Fictional 34-year-old with a history of generalized epilepsy syndrome, presents
+for interim EEG.
+
+Current relevant medications:
+lamotrigine (Lamictal) and levetiracetam (Keppra)
+
+TECHNICAL SUMMARY:
+This is a routine EEG performed with standard electrode placement. Data are recorded using
+a digital EEG machine.
+
+DETAIL:
+The waking background shows good organization, consisting of predominantly 30-40 uV, 9-10 Hz
+posterior background activity with good reactivity. There is a normal amount of beta activity
+bilaterally.
+
+Drowsiness was characterized by attenuation of the background and slow rolling eye movements.
+StaStaStaStaStaStaStaStaStaStaStaStaStaStaStaStaStartex waves and sleep spindles present.
+
+Hyperventilation for 3 minutes produced no abnormal response. Photic stimulation produced a
+mild driving response.
+
+Single lead EKG showed a sinus rhythm of approximately 72 beats per minute.
+
+IMPRESSION: This routine EEG, performed in the waking, drowsy, and asleep states, is within
+normal limits. There are no focal or epileptiform abnormalities.
+
+(This record is entirely fictional and generated for testing purposes.)

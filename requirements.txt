@@ -1,0 +1,14 @@
+langfuse
+langchain
+langchain-huggingface
+langchain-community<0.4
+ragas==0.3.9
+datasets
+chromadb
+transformers
+accelerate
+sentence-transformers
+nest_asyncio
+python-dotenv
+pandas
+torch

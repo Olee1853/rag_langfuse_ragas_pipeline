@@ -1,0 +1,23 @@
+# Secrets - never commit
+.env
+
+# Virtual environment
+venv/
+.venv/
+
+# Patient data - may contain real PHI, never commit.
+# (sample_data/ is intentionally NOT listed here - it's synthetic/fictional and safe to track.)
+patient_data/
+
+# Local vector store cache (regenerated automatically)
+chroma_patient_db/
+
+# Python
+__pycache__/
+*.pyc
+
+# Hugging Face model cache (if downloaded locally into the project)
+.cache/
+
+# OS files
+.DS_Store
